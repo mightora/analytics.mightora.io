@@ -19,6 +19,8 @@ Daily Cloudflare analytics, permanently archived as versioned JSON files and pub
 3. Under **Settings → Pages**, set **Source: GitHub Actions** and **Custom domain: analytics.mightora.io**. Set the Cloudflare CNAME for `analytics` to `mightora.github.io`. GitHub must finish domain validation before HTTPS can be enforced. DNS-only is supported for this dashboard; proxying is needed if you want this dashboard's own HTTP requests counted in zone analytics.
 4. Run **Actions → Daily archive and Pages → Run workflow** with `365`. Subsequent runs skip complete records. Initial enrichment can take time because the collector respects Cloudflare rate limits.
 
+To request a recovery through a repository commit, include `[collect analytics]` in the main-branch commit message. This explicitly triggers the default 365-day recovery on a push; ordinary commits only build and publish the retained archive.
+
 The workflow runs at **07:23 UTC daily**. GitHub schedules are best effort and can be delayed. GitHub can disable scheduled workflows on inactive public repositories; monitor runs. Successful collection commits and manual activity help keep the repository active. The page displays snapshot age and collection health.
 
 ## Counting and honest coverage
