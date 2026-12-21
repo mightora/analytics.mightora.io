@@ -1,1 +1,1 @@
-{"enabled":false,"provider":"github-actions","scheduleUtc":"23 7 * * *","checkedAt":"2026-12-20T13:35:53.303Z"}
+{"enabled":true,"provider":"github-actions","scheduleUtc":"23 7 * * *","checkedAt":"2026-12-21T11:33:11.590Z"}
